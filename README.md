@@ -22,3 +22,24 @@ developer:
   role: "Full-Stack & AI Developer"
   focus: ["Web Development", "Backend Systems", "Machine Learning"]
   status: "Building cool stuff 🚀"
+```
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,py,go,postgres,vite,vscode,postman,nodejs,github,git,docker,express,pytorch&perline=8&theme=dark" alt="My Skills" />
+  </a>
+</div>
+
+---
+
+### 📡 Connect with Me
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/mustafa-erkoc-017-mfc/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Mustafa_Erkoç-111111?style=for-the-badge&logo=linkedin&logoColor=f97316" alt="LinkedIn" />
+  </a>
+</div>
